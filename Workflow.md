@@ -24,7 +24,7 @@ Once you are sure that the position and time of the observation are correct, you
 - $a_0$, the rotation of the camera around the optical axis. 0° (north) is commonly aligned to the bottom of the image, but this may vary.
 - $V$, the linear coefficient of the projection. Typical values are on the order of $0.002$ rad/pixel.
 
-The recommended order is $a_0$ → $V$ → $x_0$ → $y_0$ → $a_0$ → $...$. The dots that are within $0.5°$ of a catalogue star will change their colour to yellow. Changing the constants slightly should produce large swaths of yellow dots.
+The recommended order is $a_0$ → $V$ → $x_0$ → $y_0$ → $a_0$ → .... The dots that are within $0.5°$ of a catalogue star will change their colour to yellow. Changing the constants slightly should produce large swaths of yellow dots.
 
 ## Refining the solution
 Once most of the dots are identified, it is beneficial to remove all stars that are in the catalogue but were not observed, whether due to being too faint, obstructed by the horizon or an object, covered by clouds or misidentified by the detection software. It is possible to mask stars that are too far from any dot or too faint (constant threshold). Conversely, sometimes it is necessary to remove dots that were detected by the software but do not match any stars -- these might be planets, airplanes or other (almost) stationary light sources.
