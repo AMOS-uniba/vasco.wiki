@@ -11,15 +11,16 @@ and then enter the virtual environment with
 
     pipenv shell
 
-Then build the GUI file with Qt6 with
+or create a virtualenv manually and add packages to it. Then build the GUI file with Qt6 with
 
     make
 
 or just run the command inside the `Makefile`.
 
-The program is run with
+The main program is run with
 
    ./main.py
 
 ### Windows
-May God have mercy on your soul. It can be done, but I cannot help you. YOu need to install all the packages
+May God have mercy on your soul. It can be done, but I cannot help you.
+You need to install all the packages, then build the GUI and run `main.py` as well.
