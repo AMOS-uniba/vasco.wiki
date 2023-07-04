@@ -19,7 +19,7 @@ or just run the command inside the `Makefile`.
 
 The main program is run with
 
-   ./main.py
+    ./main.py
 
 ### Windows
 May God have mercy on your soul. It can be done, but I cannot help you.
