@@ -42,7 +42,7 @@ The size of the kernel is determined by the `bandwidth` parameter of the smoothe
 
 The same bandwidth is applied to magnitudes: the brightness of each object should roughly correspond to the brightness of the object in the catalogue. This automatically captures the effect or dimming near the horizon (large air mass). Of course, magnitude data and the associated correction field are scalar.
 
-The `optimize` button remains avilable too and it is much faster: since the assigment is already known, only the distance between the pairs needs ot be computed instead of the full Cartesian product.
+The `optimize` button remains available too and it is much faster: since the assigment is already known, only the distance between the pairs needs ot be computed instead of the full Cartesian product.
 
 ## Exporting the dataset
 Once you are happy with the alignment the correction can be applied to the meteor and exported to an XML file using `Ctrl+E`.
