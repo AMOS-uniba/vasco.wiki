@@ -3,7 +3,7 @@ Vasco requires Python 3.11, although it is possible that at least 3.9 is enough.
 The list of required Python packages can be found in `Pipfile`.
 
 ### Linux
-THe easiest way is to install everything with `pipenv`. Just run
+The easiest way is to install everything with `pipenv`. Just run
 
     pipenv install
 
